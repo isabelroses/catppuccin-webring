@@ -455,5 +455,13 @@
         "slug": "teodot",
         "url": "https://teodot759.github.io",
         "owner": "https://teodot759.github.io/contact"
+    },
+    {
+        "name": "The Troojg Zone",
+        "slug": "troojg",
+        "about": "Personal web zone",
+        "url": "https://troojg.zone",
+        "rss": "https://troojg.zone/feed.xml",
+        "owner": "troojg@troojg.zone"
     }
 ]
