@@ -443,7 +443,7 @@
         "url": "https://autpunk.space",
         "owner": "https://bsky.app/profile/spiritomb.bsky.social"
     },
-    {
+        {
         "name": "teodot",
         "slug": "teodot",
         "url": "https://teodot759.github.io",
@@ -456,5 +456,12 @@
         "url": "https://troojg.zone",
         "rss": "https://troojg.zone/feed.xml",
         "owner": "troojg@troojg.zone"
+    },
+    {
+        "name": "nully's plaza",
+        "slug": "nully",
+        "about": "something text text text everything nully related text text something",
+        "url": "https://nully.is-a.dev"
+        "owner": "https://github.com/thatguynully",
     }
 ]
